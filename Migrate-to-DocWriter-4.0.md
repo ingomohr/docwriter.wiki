@@ -6,3 +6,5 @@ DocWriter 4.0 contains a number of changes that also affect the API provided. Th
 * SimpleDocxProcessor's method ``replaceText`` has been renamed to ``replaceVariable``.
   * Also, variables (aka placeholders) now have format ``${var-name}`` instead of ``$(var-name)``.
     * ⚠️ This means you need to update your templates so that their variables fit the new format.
+* ``TextReplacer``and ``TextReplacementRule`` have been removed.
+  * Pls use ``SimpleDocxProcessor.replaceVariable()`` instead (or Docx4J's API directly)
